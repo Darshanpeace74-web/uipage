@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgriBot - Farmer Advisory AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- Material Icons for UI elements -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Rounded" rel="stylesheet">
+  <script type="module" crossorigin src="/assets/index-BWY_447h.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CfYeDKiI.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Chat Header -->
+    <header class="chat-header">
+      <div class="agent-profile">
+        <div class="agent-avatar">
+          <span class="material-icons-rounded">eco</span>
+        </div>
+        <div class="agent-info">
+          <h1>AgriBot Advisor</h1>
+          <span class="agent-status">Online • Ready to help</span>
+        </div>
+      </div>
+      <button class="icon-button" id="clear-chat" aria-label="Clear chat" title="Clear Chat">
+        <span class="material-icons-rounded">delete_outline</span>
+      </button>
+    </header>
+
+    <!-- Message List Area -->
+    <div class="message-list" id="message-list" role="log" aria-live="polite">
+      <!-- Welcome Message -->
+      <div class="message assistant welcome-message">
+        <div class="message-avatar">
+          <span class="material-icons-rounded">eco</span>
+        </div>
+        <div class="message-bubble">
+          <p>Hello! I am your AI Agronomist. I can help you identify crop diseases, suggest irrigation schedules, and provide fertilizer recommendations. You can also upload a photo of your crop for analysis! 🌱 How can I assist your farm today?</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll to bottom pill -->
+    <button class="scroll-bottom-pill hidden" id="scroll-bottom">
+      ↓ New messages
+    </button>
+
+    <!-- Input Area -->
+    <div class="chat-input-container">
+      <!-- Image Preview Container -->
+      <div id="image-preview-container" class="hidden">
+        <img id="image-preview" src="" alt="Selected image preview">
+        <button id="remove-image" aria-label="Remove image">
+          <span class="material-icons-rounded">close</span>
+        </button>
+      </div>
+      
+      <form class="chat-input-form" id="chat-form">
+        <!-- File Upload -->
+        <label class="icon-button upload-btn" aria-label="Upload Image">
+          <span class="material-icons-rounded">add_photo_alternate</span>
+          <input type="file" id="image-upload" accept="image/*" class="hidden-input">
+        </label>
+        
+        <!-- Text Input -->
+        <textarea id="chat-input" placeholder="Describe a crop issue or ask for advice... (Shift+Enter for new line)" rows="1"></textarea>
+        
+        <!-- Send Button -->
+        <button type="submit" class="icon-button send-btn" id="send-button" aria-label="Send message" disabled>
+          <span class="material-icons-rounded">send</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
